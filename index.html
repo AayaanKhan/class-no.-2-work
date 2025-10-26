@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Classes in Javascript</title>
+    </head>
+    <body>
+        <button onclick="submit()">Submit</button>
+        <button onclick="cancel()">Cancel</button>
+
+        <script>
+            class Railway {
+                submission (name, ticket) {
+                    alert ("form has been submiited by" + name + "and the ticket number is" + ticket)
+                }
+                cancellation() {
+                    alert("form has been cancelled")
+                }
+            }
+
+            class flight extends Railway {
+                fly (name, ticket) {
+                    alert ("flight has been booked by" + name + "and the ticket number is" + ticket)
+                }
+            }
+            function submit () {
+                var alex = new Railway
+
+                alex.submission("Alex", "C211")
+            }
+            function cancel() {
+                harry = new flight
+                harry.submission("Harry", "B12")
+            }
+        </script>
+    </body>
+</html>
